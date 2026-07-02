@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人网站 - 我的日常</title>
+    <style>
+        * {margin:0;padding:0;box-sizing:border-box;font-family:"Microsoft Yahei",sans-serif;}
+        body {background:#f7f5ff; color:#333; line-height:1.6;}
+        .banner {
+            width:100%;
+            height:280px;
+            background:url('https://picsum.photos/id/1036/1200/400') center/cover no-repeat;
+            position:relative;
+        }
+        .banner-title {
+            position:absolute;
+            top:30px;
+            left:40px;
+            font-size:48px;
+            color:#7a4fb0;
+            font-weight:bold;
+        }
+        .banner-sub {
+            position:absolute;
+            bottom:30px;
+            right:40px;
+            font-size:22px;
+            color:#7a4fb0;
+        }
+        .nav-bar {
+            display:flex;
+            background:#d9d0f5;
+        }
+        .nav-bar a {
+            flex:1;
+            text-align:center;
+            padding:14px 0;
+            text-decoration:none;
+            color:#5a3a80;
+            font-size:16px;
+            border-right:1px solid #cbb9f0;
+        }
+        .nav-bar a:last-child {border-right:none;}
+        .nav-bar a.active {background:#b8a2e0; color:#fff;}
+        .container {
+            max-width:1200px;
+            margin:30px auto;
+            display:grid;
+            grid-template-columns:40% 60%;
+            gap:25px;
+            padding:0 20px;
+        }
+        .left-img {
+            display:flex;
+            flex-direction:column;
+            gap:15px;
+        }
+        .left-img img {
+            width:100%;
+            border-radius:8px;
+            box-shadow:0 2px 8px rgba(122,79,176,0.15);
+        }
+        .right-info {
+            display:flex;
+            flex-direction:column;
+            gap:20px;
+        }
+        .info-table {
+            width:100%;
+            border-collapse:collapse;
+            background:#f0ecff;
+        }
+        .info-table td {
+            padding:12px 16px;
+            border:1px solid #e2d9f7;
+            font-size:15px;
+        }
+        .info-table td:first-child {
+            background:#e8e2fb;
+            color:#5a3a80;
+            font-weight:bold;
+            width:120px;
+        }
+        .text-box {
+            background:#f0ecff;
+            padding:20px;
+            border-radius:8px;
+            border:1px solid #e2d9f7;
+            font-size:15px;
+        }
+        .footer {
+            text-align:right;
+            padding:20px 40px;
+            color:#7a4fb0;
+            font-size:13px;
+        }
+    </style>
+</head>
+<body>
+    <div class="banner">
+        <div class="banner-title">个人网站</div>
+        <div class="banner-sub">世界很广阔</div>
+    </div>
+
+    <div class="nav-bar">
+        <a href="index.html">简介</a >
+        <a href="daily.html" class="active">我的日常</a >
+        <a href="hometown.html">我的家乡</a >
+        <a href="album.html">我的相册</a >
+        <a href="hobby.html">我的爱好</a >
+    </div>
+
+    <div class="container">
+        <div class="left-img">
+            <img src="photo3.jpg" alt="日常记录">
+<img src="photo4.jpg" alt="日常记录">
+        </div>
+        <div class="right-info">
+            <table class="info-table">
+                <tr><td>日常作息</td><td>上课、自习、画画、看电影、综艺</td></tr>
+                <tr><td>晨间习惯</td><td>起床、吃早餐、上课</td></tr>
+                <tr><td>课余活动</td><td>做饭、摄影、出门散步、逛商场、吃吃喝喝</td></tr>
+                <tr><td>晚间安排</td><td>阅读、画画、刷短视频、玩游戏、看电影</td></tr>
+                <tr><td>周末计划</td><td>拍照、出游、作业、休闲娱乐</td></tr>
+            </table>
+            <div class="text-box">
+我的日常简单又治愈，在学校认真上课完成学习任务，课余时间喜欢安安静静画画、拍照，记录身边的小美好，有时会看一些电影、综艺，放松自我。闲暇时会给自己做甜点、美食，我比较享受做美食的过程，能给我带来成就感。我不喜欢匆忙的生活，更喜欢慢节奏、松弛的日常，在平凡小事里感受生活的温柔与美好。
+            </div>
+        </div>
+    </div>
+    <div class="footer">版权所有©</div>
+</body>
+</html>
